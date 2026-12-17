@@ -98,8 +98,6 @@ REST · SSE · Spring Scheduler · Flyway · MyBatis · JUnit
 - KTOA ITSM 전자서명 기능과 스마트초이스 모바일 화면 약 20개 개선
 - 데이터 건수와 실제 업무 화면을 함께 점검하고 배포 이후 운영 동작까지 확인
 
-[트루본 경력 포트폴리오 자세히 보기](https://succulent-bamboo-7a2.notion.site/3c67ccd6244381f981edd56d387eaec5?pvs=74)
-
 ---
 
 ## Portfolio
