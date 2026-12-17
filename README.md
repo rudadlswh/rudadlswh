@@ -104,7 +104,7 @@ REST · SSE · Spring Scheduler · Flyway · MyBatis · JUnit
 
 - [iOS 개발자 포트폴리오](https://succulent-bamboo-7a2.notion.site/iOS-3c67ccd6244381239ce7df5ef952893a)
 - [백엔드 개발자 포트폴리오](https://succulent-bamboo-7a2.notion.site/3c67ccd624438112aebac2c9186a3fdf)
-- [트루본 경력 포트폴리오](https://succulent-bamboo-7a2.notion.site/3c67ccd6244381f981edd56d387eaec5?pvs=74)
+
 
 ## Contact
 
